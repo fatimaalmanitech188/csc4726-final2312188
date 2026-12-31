@@ -1,0 +1,7 @@
+uid=1019(ali188) gid=1026(ali188) groups=1026(ali188),1024(sales188)
+uid=1020(sara188) gid=1027(sara188) groups=1027(sara188),1024(sales188)
+uid=1021(omar188) gid=1028(omar188) groups=1028(omar188),1025(hr188)
+uid=1022(zara188) gid=1029(zara188) groups=1029(zara188),1025(hr188)
+drwx------ 2 root root     4096 Dec 31 11:51 /srv/backups
+drwxrws--- 2 root hr188    4096 Dec 31 11:52 /srv/hr188
+drwxrws--- 2 root sales188 4096 Dec 31 11:52 /srv/sales188
